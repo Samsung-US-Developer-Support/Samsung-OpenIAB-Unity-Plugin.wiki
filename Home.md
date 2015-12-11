@@ -21,12 +21,14 @@ Samsung OpenIAB Unity Plugin release provides the following files:
 ### Plugin
 * OpenIAB-plugin.unitypackage – Unity Package to integrate with your Unity application.
 * OpenIAB Unity PlugIn – Library and plugin source code
+
 ### Sample Application
 * CityFlyerProject.unitypackage – Unity package for Sample application 
 * CityFlyerProject_options.unitypackage – Unity package for Sample application with test menu 
 * CityFlyerProjectPlayerSettings.unitypackage – Unity package with project settings for the sample application
 * CityIAP.apk – Sample application apk
-* CityIAP_options.apk – Sample application apk with test menu 
+* CityIAP_options.apk – Sample application apk with test menu
+
 ### Documentation
 * Samsung OpenIAB Unity Plugin Integration Guide for Samsung Galaxy Apps
 * OpenIAB Unity Plugin API Reference for Samsung IAP 3.0
