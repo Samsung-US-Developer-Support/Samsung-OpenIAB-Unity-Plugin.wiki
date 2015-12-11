@@ -19,13 +19,15 @@ Client-side caching allows faster retrieval of a list of user-purchased items fo
 # For Developers
 Samsung OpenIAB Unity Plugin release provides the following files:
 ### Plugin
-OpenIAB-plugin.unitypackage – Unity Package to integrate with your Unity application.
-OpenIAB Unity PlugIn – Library and plugin source code
-CityFlyerProject.unitypackage – Unity package for Sample application 
-CityFlyerProject_options.unitypackage – Unity package for Sample application with test menu 
-CityFlyerProjectPlayerSettings.unitypackage – Unity package with project settings for the sample application
-CityIAP.apk – Sample application apk
-CityIAP_options.apk – Sample application apk with test menu 
-             Samsung OpenIAB Unity Plugin Integration Guide for Samsung Galaxy Apps – Under review by Patrick in order to produce first initial version in PDF format
-        API Reference – Under review by Patrick in order to produce first initial version in PDF format. 
-         RC4ReleaseNotes.txt – Ready to upload
+* OpenIAB-plugin.unitypackage – Unity Package to integrate with your Unity application.
+* OpenIAB Unity PlugIn – Library and plugin source code
+### Sample Application
+* CityFlyerProject.unitypackage – Unity package for Sample application 
+* CityFlyerProject_options.unitypackage – Unity package for Sample application with test menu 
+* CityFlyerProjectPlayerSettings.unitypackage – Unity package with project settings for the sample application
+* CityIAP.apk – Sample application apk
+* CityIAP_options.apk – Sample application apk with test menu 
+### Documentation
+* Samsung OpenIAB Unity Plugin Integration Guide for Samsung Galaxy Apps
+* OpenIAB Unity Plugin API Reference for Samsung IAP 3.0
+      
