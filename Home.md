@@ -15,3 +15,17 @@ Identification is based on the service app package name instead of a 12-digit it
 Commercial item IDs can be conveniently managed and identified using a custom item name instead of a 12-digit product item ID.
 * **Faster lists of user-purchased items.**
 Client-side caching allows faster retrieval of a list of user-purchased items for the specified item ID. 
+
+# For Developers
+Samsung OpenIAB Unity Plugin release provides the following files:
+### Plugin
+OpenIAB-plugin.unitypackage – Unity Package to integrate with your Unity application.
+OpenIAB Unity PlugIn – Library and plugin source code
+CityFlyerProject.unitypackage – Unity package for Sample application 
+CityFlyerProject_options.unitypackage – Unity package for Sample application with test menu 
+CityFlyerProjectPlayerSettings.unitypackage – Unity package with project settings for the sample application
+CityIAP.apk – Sample application apk
+CityIAP_options.apk – Sample application apk with test menu 
+             Samsung OpenIAB Unity Plugin Integration Guide for Samsung Galaxy Apps – Under review by Patrick in order to produce first initial version in PDF format
+        API Reference – Under review by Patrick in order to produce first initial version in PDF format. 
+         RC4ReleaseNotes.txt – Ready to upload
