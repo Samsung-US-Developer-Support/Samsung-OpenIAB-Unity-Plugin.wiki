@@ -33,3 +33,4 @@ Samsung OpenIAB Unity Plugin release provides the following files:
 * Samsung OpenIAB Unity Plugin Integration Guide for Samsung Galaxy Apps
 * OpenIAB Unity Plugin API Reference for Samsung IAP 3.0
       
+# License
