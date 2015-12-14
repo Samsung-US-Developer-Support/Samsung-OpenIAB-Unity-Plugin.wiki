@@ -34,3 +34,4 @@ Samsung OpenIAB Unity Plugin release provides the following files:
 * OpenIAB Unity Plugin API Reference for Samsung IAP 3.0
       
 # License
+The source code of the Samsung OpenIAB Unity plugin is available under the terms of the Apache License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0
