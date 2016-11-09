@@ -31,8 +31,8 @@ You can also find the documentation online at Samsung Developers Resources [webs
 * CityIAP_options.apk – Sample application apk with test menu
 
 ### Documentation
-* Samsung OpenIAB Unity Plugin Integration Guide for Samsung Galaxy Apps
-* OpenIAB Unity Plugin API Reference for Samsung IAP 3.0
+* Samsung OpenIAB Unity Plugin Integration Guide for Samsung IAP 4.0.1
+* OpenIAB Unity Plugin API Reference for Samsung IAP 4.0.1
       
 # License
 Copyright 2015, Samsung Electronics America Inc.
